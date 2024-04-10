@@ -98,7 +98,7 @@ import { NotifierModule } from 'angular-notifier';
     RouterModule.forRoot([
       { path: '', component: MainComponent, pathMatch: 'full' },
       { path: 'spreadsheet/new', component: NewDocumentComponent },
-      { path: 'spreadsheet/:folderName', component: SpreadsheetComponent },
+      { path: 'spreadsheet/:folderName/:page/:pages', component: SpreadsheetComponent },
     ]),
     SpreadsheetEditorModule.forRoot({ rootUrl: environment.apiUrl }),
     ApiModule.forRoot({ rootUrl: environment.apiUrl }),
