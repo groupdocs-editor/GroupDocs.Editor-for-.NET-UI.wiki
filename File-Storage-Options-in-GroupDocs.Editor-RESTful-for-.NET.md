@@ -1,5 +1,3 @@
-# File Storage Options in GroupDocs.Editor RESTful for .NET
-
 GroupDocs.Editor is a comprehensive document editing API that enables developers to integrate advanced document editing functionalities into their .NET applications. In this wiki article, we will explore how to specify file storage options for a GroupDocs.Editor RESTful service using ASP.NET Core Web API. By allowing users to choose between different storage providers such as AWS S3, local storage, and Azure Blob Storage, developers can tailor the solution to meet specific requirements.
 
 ## Setting up the Environment
