@@ -10,3 +10,6 @@
   * [Angular Spreadsheet Editor for GroupDocs.Editor UI](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Angular-Spreadsheet-Editor-for-GroupDocs.Editor-UI)
   * [Angular WordProcessing  Editor for GroupDocs.Editor UI](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Angular-WordProcessing--Editor-for-GroupDocs.Editor-UI)
   * [Samples Angular Document's editors](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/tree/master/samples/DocumentEditors)
+* Request example to GroupDocs.Editor RESTful API
+  * [Create new document GroupDocs.Editor RESTful API](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Create-new-document-GroupDocs.Editor-RESTful-API)
+  * [Document Upload Requests via GroupDocs.Editor RESTful API](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Document-Upload-Requests-via-GroupDocs.Editor-RESTful-API)
