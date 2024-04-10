@@ -1,5 +1,3 @@
-# Licensing in GroupDocs.Editor RESTful for .NET
-
 After configuring file storage options in your GroupDocs.Editor RESTful service, the next crucial step is licensing. Proper licensing ensures that your application operates within the legal boundaries and unlocks the full potential of GroupDocs.Editor. In this article, we will discuss how to set up licensing in GroupDocs.Editor RESTful for .NET.
 
 ## Setting up Licensing
