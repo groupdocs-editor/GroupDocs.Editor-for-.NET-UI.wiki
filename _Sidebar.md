@@ -6,3 +6,6 @@
   * [Samples RestFul Service with ASP.NET Core Web API](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/tree/master/samples)
 * Creating Document Editor Angular App
   * [Angular Email Editor for GroupDocs.Editor UI](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Angular-Email-Editor-for-GroupDocs.Editor-UI)
+  * [Angular Presentation Editor for GroupDocs.Editor UI](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Angular-Presentation-Editor-for-GroupDocs.Editor-UI)
+  * [Angular Spreadsheet Editor for GroupDocs.Editor UI](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Angular-Spreadsheet-Editor-for-GroupDocs.Editor-UI)
+  * [Angular WordProcessing  Editor for GroupDocs.Editor UI](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Angular-WordProcessing--Editor-for-GroupDocs.Editor-UI)
