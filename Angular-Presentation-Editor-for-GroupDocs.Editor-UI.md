@@ -98,7 +98,7 @@ import { NotifierModule } from 'angular-notifier';
     RouterModule.forRoot([
       { path: '', component: MainComponent, pathMatch: 'full' },
       { path: 'presentation/new', component: NewDocumentComponent },
-      { path: 'presentation/:folderName', component: PresentationComponent },
+      { path: 'presentation/:folderName/:page/:pages', component: PresentationComponent },
     ]),
     PresentationEditorModule.forRoot({ rootUrl: environment.apiUrl }),
     ApiModule.forRoot({ rootUrl: environment.apiUrl }),
