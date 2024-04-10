@@ -1,11 +1,10 @@
+**Setting up GroupDocs.Editor UI Email in Angular App**
 
-**Creating an Angular App for GroupDocs.Editor UI Email**
-
-GroupDocs.Editor UI Email provides a powerful Angular component for editing email documents within your Angular applications. In this wiki article, we'll guide you through setting up a new Angular app and integrating the GroupDocs.Editor UI Email component.
+GroupDocs.Editor UI Email offers a robust Angular component for editing email documents within Angular applications. Follow these steps to set up a new Angular app and integrate GroupDocs.Editor UI Email seamlessly.
 
 ### 1. Creating a New Angular App
 
-Start by creating a new Angular app using the Angular CLI. Run the following command in your terminal:
+Start by creating a new Angular app named `groupdocs-editor-ui-email-app` using Angular CLI:
 
 ```bash
 ng new groupdocs-editor-ui-email-app
@@ -40,6 +39,18 @@ module.exports = {
 }
 ```
 
+### 3.1. Updating styles.css
+
+In your `styles.css`, add the following imports:
+
+```css
+@import "~angular-notifier/styles";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+```
+
 ### 4. Adding Material Theme to Styles
 
 Add the Angular Material theme to your styles in the `angular.json` file:
@@ -53,7 +64,7 @@ Add the Angular Material theme to your styles in the `angular.json` file:
 
 ### 5. Setting API URL in environment.ts
 
-In your `environment.ts` file, specify the API URL for the GroupDocs.Editor RESTful service:
+Specify the API URL for the GroupDocs.Editor RESTful service in your `environment.ts` file:
 
 ```typescript
 export const environment = {
@@ -61,11 +72,12 @@ export const environment = {
   apiUrl: "https://localhost:32774"
 };
 ```
-* `apiUrl`: should allow to connect to refer to the the GroupDocs.Editor RestFul Service, see how to create [official documentation](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/GroupDocs.Editor-RESTful-for-.Net).
+
+Ensure `apiUrl` points to your GroupDocs.Editor RESTful service. Refer to the [official documentation](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/GroupDocs.Editor-RESTful-for-.Net) for details.
 
 ### 6. Modifying app.module.ts
 
-Modify your `app.module.ts` file to import the necessary modules and specify routes:
+Update your `app.module.ts` to import necessary modules and specify routes:
 
 ```typescript
 import { EmailEditorModule } from '@groupdocs/groupdocs.editor.angular.ui-email';
@@ -91,7 +103,7 @@ import { NotifierModule } from 'angular-notifier';
     EmailEditorModule.forRoot({ rootUrl: environment.apiUrl }),
     ApiModule.forRoot({ rootUrl: environment.apiUrl }),
     MaterialModule,
-    NotifierModule,
+    NotifierModule.withConfig(customNotifierOptions),
   ],
   providers: [],
   bootstrap: [AppComponent]
