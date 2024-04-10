@@ -4,3 +4,5 @@
   * [File Storage Options](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/File-Storage-Options-in-GroupDocs.Editor-RESTful-for-.NET)
   * [Containerizing GroupDocs.Editor RESTful for .NET](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Running-GroupDocs.Editor-RESTful-for-.NET-in-Docker)
   * [Samples RestFul Service with ASP.NET Core Web API](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/tree/master/samples)
+* Creating Document Editor Angular App
+  * [Angular Email Editor for GroupDocs.Editor UI](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Angular-Email-Editor-for-GroupDocs.Editor-UI)
