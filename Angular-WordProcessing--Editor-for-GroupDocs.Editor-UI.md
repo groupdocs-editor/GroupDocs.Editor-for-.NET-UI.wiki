@@ -97,8 +97,9 @@ import { NotifierModule } from 'angular-notifier';
     BrowserAnimationsModule,
     RouterModule.forRoot([
       { path: '', component: MainComponent, pathMatch: 'full' },
-      { path: 'wordpdf/new', component: NewDocumentComponent },
-      { path: 'wordpdf/:folderName', component: WordProcessingPdfComponent },
+      { path: 'wordProcessing/new', component: NewDocumentComponent },
+      { path: 'wordProcessing/:folderName', component: WordProcessingComponent },
+      { path: 'pdf/:folderName', component: PdfComponent },
     ]),
     WordProcessingPdfEditorModule.forRoot({ rootUrl: environment.apiUrl }),
     ApiModule.forRoot({ rootUrl: environment.apiUrl }),
