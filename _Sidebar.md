@@ -3,3 +3,4 @@
   * [Licensing in GroupDocs.Editor](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Licensing-in-GroupDocs.Editor-RESTful-for-.NET)
   * [File Storage Options](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/File-Storage-Options-in-GroupDocs.Editor-RESTful-for-.NET)
   * [Containerizing GroupDocs.Editor RESTful for .NET](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Running-GroupDocs.Editor-RESTful-for-.NET-in-Docker)
+  * [RestFul Service with ASP.NET Core Web API sample](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/tree/master/samples/GroupDocs.Editor.UI.ApiSample)
