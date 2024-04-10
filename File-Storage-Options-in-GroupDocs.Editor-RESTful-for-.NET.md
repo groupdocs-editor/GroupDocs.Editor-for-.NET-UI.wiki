@@ -18,17 +18,23 @@ This allows users to choose between AWS S3, local storage, or Azure Blob Storage
 
 ## Configuration via appsettings.json
 
-The configuration details for each storage provider can be specified in the `appsettings.json` file. For instance, for AWS S3 Storage:
+The configuration details for each storage provider can be specified in the `appsettings.json` file. For instance: 
+
+### AWS S3 Storage:
 
 ```json
 "AWS": {
-    "Profile": "s3-dotnet-demo",
+    "Profile": "s3-groupdoc-editor-demo",
+    "Bucket": "groupdocs-app",
+    "RootFolderName": "groupdocseditor",
+    "LinkExpiresDays": 360,
     "Region": "us-west-2",
-    "BucketName": "groupDocs-editor-files"
+    "AccessKey": "AKIA",
+    "SecretKey": "yn6dri"
 }
 ```
 
-For Local Storage:
+### Local Storage:
 
 ```json
 "LocalStorageOptions": {
@@ -37,7 +43,11 @@ For Local Storage:
 }
 ```
 
-And for Azure Blob Storage:
+> To enable users to utilize Local File storage, ensure that the `LocalFile` property in the `FeatureManagement` section of `appsettings.json` is set to `true`.
+
+> Ensure to replace placeholder values such as `pathToStorage` and `https://yourBaseUrl` with actual configuration details.
+
+### Azure Blob Storage:
 
 ```json
 "AzureBlobOptions": {
@@ -48,12 +58,6 @@ And for Azure Blob Storage:
 }
 ```
 
-Ensure to replace placeholder values such as `pathToStorage` and `https://yourBaseUrl` with actual configuration details.
-
-### Enabling LocalFile in Feature Management
-
-To enable users to utilize Local File storage, ensure that the `LocalFile` property in the `FeatureManagement` section of `appsettings.json` is set to `true`.
-
-### Conclusion
+___
 
 Configuring file storage options in GroupDocs.Editor RESTful for .NET provides flexibility and customization for users. By allowing users to choose between AWS S3, local storage, or Azure Blob Storage, developers can cater to various use cases and preferences. Utilizing the `appsettings.json` file for configuration makes the process straightforward and manageable. With these options in place, developers can seamlessly integrate document editing functionalities into their .NET applications using GroupDocs.Editor.
