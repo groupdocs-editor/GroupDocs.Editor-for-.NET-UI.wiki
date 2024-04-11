@@ -61,6 +61,53 @@ app.MapControllers();
 
 ## Conclusion
 
+Here's the code snippet for `Program.cs` file incorporating the optional CORS policy for local development:
+
+```csharp
+using GroupDocs.Editor.UI.Api.Extensions;
+using GroupDocs.Editor.UI.Api.Services.Implementation;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.Extensions.DependencyInjection;
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Add license for GroupDocs.Editor or remove for use Trial mode.
+builder.Services.AddEditorLicense<Base64FileLicenseService>(builder.Configuration);
+
+// Add services to the container.
+builder.Services.AddEditorControllers();
+builder.Services.AddEditorSwagger();
+builder.Services.AddEditor<AwsS3Storage>(builder.Configuration);
+
+// Optional: Add CORS policy for local development.
+builder.Services.AddCors(p => p.AddPolicy("corsApp", policy =>
+{
+    policy.WithOrigins("*").AllowAnyMethod().AllowAnyHeader().AllowAnyOrigin();
+}));
+
+var app = builder.Build();
+
+// Configure the HTTP request pipeline.
+app.UseHttpsRedirection();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseEditorSwaggerUI();
+}
+
+// Optional: Use CORS policy for local development.
+app.UseCors(x => x
+    .AllowAnyOrigin()
+    .AllowAnyMethod()
+    .AllowAnyHeader());
+
+app.MapControllers();
+
+app.Run();
+```
+
+> This version includes the optional CORS policy setup for local development, allowing requests from any origin during development.
+
 In this guide, we've covered the process of creating a GroupDocs.Editor RestFul Service with ASP.NET Core Web API. By following these steps, you can integrate GroupDocs.Editor into your application, providing powerful document editing capabilities. Utilizing FeatureManagement allows you to customize the supported formats based on your application's requirements. Additionally, Swagger provides convenient API documentation for easier integration and testing.
 
 Feel free to explore further functionalities and customization options provided by GroupDocs.Editor to optimize your document editing service.
