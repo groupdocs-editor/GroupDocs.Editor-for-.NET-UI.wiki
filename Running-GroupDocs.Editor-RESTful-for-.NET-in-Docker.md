@@ -8,8 +8,6 @@ To run GroupDocs.Editor RESTful for .NET in Docker, you need to prepare a Docker
 
 ```Dockerfile
 RUN apt-get update && apt-get install -y \
- libgdiplus  \
- libc6-dev  \
  libfontconfig1 \
  libfreetype6 \
  libexpat1 \
