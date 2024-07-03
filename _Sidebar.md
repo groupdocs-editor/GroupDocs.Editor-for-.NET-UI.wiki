@@ -13,3 +13,4 @@
 * Request example to GroupDocs.Editor RESTful API
   * [Create new document GroupDocs.Editor RESTful API](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Create-new-document-GroupDocs.Editor-RESTful-API)
   * [Document Upload Requests via GroupDocs.Editor RESTful API](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/Document-Upload-Requests-via-GroupDocs.Editor-RESTful-API)
+  * [GroupDocs.Editor RESTful for .NET via jQuery](https://github.com/groupdocs-editor/GroupDocs.Editor-for-.NET-UI/wiki/GroupDocs.Editor-RESTful-for-.NET-via-jQuery)
