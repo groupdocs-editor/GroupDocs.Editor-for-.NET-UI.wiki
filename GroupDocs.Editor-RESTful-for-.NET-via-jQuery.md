@@ -1,0 +1,1 @@
+GroupDocs.Editor RESTful for .NET via jQuery is a powerful document editing API that enables developers to integrate document editing capabilities into their .NET applications using jQuery. This API allows for seamless editing, conversion, and manipulation of various document formats directly within web applications.
